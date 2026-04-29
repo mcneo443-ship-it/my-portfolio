@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/signup.css">
+    <link rel="stylesheet" href="../css/survey.css">
+    <link rel="stylesheet" href="../css/animation.css">
+    <link rel="stylesheet" href="../css/media_query.css">
+    <link rel="stylesheet" href="../bootstrap-5.3.7-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paid_Survey</title>
+</head>
+<body>
+    <!-- Falling Objects -->
+     <div class="falling-container">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+     </div>
+
+
+    <!-- Brand Logo -->
+    <div id="brand-logo" class=""><a class="navbar-brand" href="../html/index.html"><<MAC-NEO/>MAC-NEO/></a> <a href="#" id="Login">Sign In</a></div>
+
+    <div id="Sign-up-main">
+        <div class="container">
+            <div class="row">
+                <div id="survey-text" class="col-lg-6">
+                    <h3>Make money online with Mac-Neo</h3>
+                    <h5 class="mt-4">Complete paid surveys. Earn points & redeem for Free Cash & Gift cards from</h5>
+                    <div id="img-box" class="mt-2">
+                        <img src="../img/37e7a8233f08e40d715ed94eb1f302f1.png" alt="" width="100px" height="80px" class="img-fluid">
+                        <img src="../img/amazon-logo-editorial-icon-isolated-600nw-2333488123.png" width="100px" height="100px" alt="" class="img-fluid">
+                        <img src="../img/visa-logo-visa-icon-free-free-vector.png" alt="" width="100px" height="80px" class="img-fluid">
+                        <img src="../img/247-2478138_logo-steam-blackbg-get-it-on-steam-button.png" width="100px" height="80px" alt="" class="img-fluid">
+                        <img src="../img/ZnYqEZbWFbowexw8_using-our-logo_I6738-93684-3626-51326.png" width="150px" height="100px" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+
+                <div class="col-lg-6" id="sign-up-form">
+                    <form action="/action_page.php0" id="form" method="post">
+                        <h2>Start Today - It's Free</h2>
+                        <a href="#" id="face-book"><i class="bi bi-facebook"></i> Sign up with Facebook</a>
+                        <div class="hr-box">
+                            <hr>
+                            <p>OR</p> 
+                            <hr>
+                        </div>
+
+                        <div class="input-container email">
+                            <i class="bi bi-person icon"></i>
+                            <input type="text" name="username" id="username" placeholder="Username" onkeyup="validateName()">
+                            <p id="name-error" class="error"></p>
+                        </div>
+
+                        <div class="input-container email">
+                            <i class="bi bi-envelope icon"></i>
+                            <input type="email" name="email" id="email"  onkeyup="validateEmail()" placeholder="Enter Your Email">
+                            <p id="email-error" class="error"></p>
+                        </div>
+
+                        <div class="input-container email">
+                            <i class="bi bi-telephone icon"></i>
+                            <input type="tel" name="phone" id="phone" onkeyup="validatePhone()" placeholder="1234567890">
+                            <p id="phone-error" class="error"></p>
+                        </div>
+
+                        <div class="input-container password">
+                            <i class="bi bi-lock icon"></i>
+                            <input type="text" name="password" id="password" onkeyup="validatePassword()" placeholder="Choose a Password">
+                            <p id="password-error" class="error"></p>
+                        </div>
+
+                        <p class="text-center"><a href="#">Someone referred me(optional)</a></p>
+                        
+                        <div class="input-container submit">
+                            <a id="make-money" href="#" onclick="validateForm()">Start Making Money</a>
+                            <p id="submit-error" class="error"></p>
+                        </div>
+                        
+                        <p id="condition">By clciking 'Signup with Facebook' or 'Start Making Money' ad signing up, i verify that i read and agree to the <span>Terms of Service</span> and the <span>Privacy Policy</span>. I agree to receive emails from Mac-Neo.com and understant that i can opt out at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+     <div id="survey-main">
+        <div class="container">
+            <div id="instruction-box">
+                <h5>Dear User, Please read the following rules.</h5>
+                <ul>
+                    <li>Participants must provide truthful answers</li>
+                    <li>You cannot restart a section of survey</li>
+                    <li>Using VPN to mask your location is not allowed</li>
+                    <li>Participants must be atleast 18yrs old</li>
+                    <li>You must not use more than one account</li>
+                </ul>
+                <div id="survey-btn-box">
+                    <a id="start-survey" href="../html/survey.html">Start Survey</a>
+                    <a href="../html/index.html" id="home-btn">Back to Portfolio</a>
+                </div>
+            </div>
+
+            <div id="congrats-box">
+                <div id="large-icon"><p><i class="bi bi-shield-fill-check"></i></p></div>
+                <h1>Congratulations !</h1>
+                <p>You are Qualified to Take Survey</p>
+
+                <a href="#" onclick="showInstruction()" id="continue">Continue</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../JavaScript/survey.js"></script>
+    <script src="../JavaScript/validation.js"></script>
+    <script src="../JavaScript/survey-rule.js"></script>
+</body>
+</html>

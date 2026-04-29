@@ -1,0 +1,203 @@
+@media (max-width: 1200px){
+    
+    #clock{
+        font-size: 16px;
+    }
+    #theme i{
+        font-size: 16px;
+    }
+    #php{
+        right: 1rem !important;
+    }
+    #react{
+        right: 1rem;
+    }
+    #javascript{
+        left: 0;
+    }
+}
+
+@media (max-width: 1100px){
+    .navbar{
+        padding: 0.3rem 0.7rem !important;
+    }
+    .nav-link{
+        font-size: 12px !important;
+    }
+    .nav-link i{
+        font-size: 12px !important;
+    }
+    #hero-row{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+    }
+    .initial-col{
+        margin: auto;
+        width: 700px !important;
+        margin-top: 3rem !important;
+    }
+    .initial-col h1{
+        font-size: 60px !important;
+    }
+    .relative-col{
+        margin: auto;
+    }
+    #clock{
+        font-size: 14px;
+    }
+    #php{
+        right: 0 !important;
+    }
+    #react{
+        right: 0;
+    }
+    #javascript{
+        left: 0;
+    }
+}
+
+@media (max-width: 1000px){
+    .initial-col{
+        margin: auto;
+        margin-left: 7rem;
+        width: 700px !important;
+        margin-top: 3rem !important;
+    }
+    .relative-col{
+        margin-left: 15rem !important;
+    }
+    .script{
+        width: 200px;
+        font-size: 20px;
+    }
+    #php{
+        left: 15rem !important;
+    }
+    #react{
+        left: 15rem !important;
+    }
+    #javascript{
+        left: -2rem;
+    }
+}
+
+
+@media (max-width: 800px){
+    .initial-col{
+        margin: auto;
+        margin-left: 2rem;
+        width: 700px !important;
+        margin-top: 3rem !important;
+    }
+    .relative-col{
+        margin-left: 9rem !important;
+    }
+    #large-icon-container{
+        width: 300px;
+        height: 300px;
+        font-size: 70px;
+        padding: 5rem;
+    }
+    .script{
+        display: none !important;
+    }
+    #php{
+        left: 15rem !important;
+    }
+    #react{
+        left: 15rem !important;
+    }
+    #javascript{
+        left: -2rem;
+    }
+}
+
+
+@media (max-width: 800px){
+    .initial-col{
+        margin: auto;
+        margin-left: 2rem;
+        width: 700px !important;
+        margin-top: 3rem !important;
+    }
+    .relative-col{
+        margin-left: 3rem !important;
+    }
+    #large-icon-container{
+        width: 300px;
+        height: 300px;
+        font-size: 70px;
+        padding: 5rem;
+    }
+    #in-touch{
+        background-image: linear-gradient(to right, green, blue, aqua);
+        padding: 0.5rem 1rem;
+        border: none;
+        border-radius: 10px;
+        color: #fff;
+        font-weight: 600;
+        transition: .3s;
+    }
+    #view-project{
+        background: transparent;
+        color: var(--brand-color-two);
+        padding: 0.5rem 1rem;
+        border: 2px solid var(--brand-color-two);
+        transition: .3s;
+        border-radius: 10px;
+        font-weight: 600;
+    }
+}
+
+
+@media (max-width: 850px){
+    .initial-col{
+        margin-left: 0rem;
+    }
+    .initial-col h5{
+        font-size: 18px !important;
+    }
+    .initial-col h1{
+        font-size: 30px !important;
+    }
+    .initial-col h6{
+        font-size: 14px !important;
+    }
+    .initial-col p{
+        font-size: 13px !important;
+    }
+    .hero-btn{
+        padding: 0.5rem 1rem;
+        font-size: 14px !important;
+    }
+    .relative-col{
+        margin-left: 1rem !important;
+    }
+    .script{
+        width: 200px;
+        font-size: 20px;
+    }
+    #php{
+        left: 15rem !important;
+    }
+    #react{
+        left: 15rem !important;
+    }
+    #javascript{
+        left: -2rem;
+    }
+    .about-box hr{
+        display: none;
+    }
+    .about-card{
+        width: 100% !important;
+    } 
+    .project-card a{
+        font-size: 10px;
+        padding: 0.2rem 0.7rem;
+    }
+    #survey{
+        display: none;
+    }
+}

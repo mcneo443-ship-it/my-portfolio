@@ -1,0 +1,377 @@
+/* font link */
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --brand-color: #0a0f28;
+    --brand-color-two: #00ffbf;
+    --primary-color: #a7b7c9;
+    --color-dark: #1e293b;
+    --color-gradient: linear-gradient(to right, green, aqua, blue);
+    --background-color: #0f172a;
+    --secondary-color: #000;
+    --header-font: "IBM Plex Mono", monospace;
+    --body-font: "Julius Sans One", sans-serif;
+}
+
+body{
+   /* overflow: hidden !important; */
+}
+/* brand logo */
+#brand-logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+}
+#brand-logo #sign-in{
+    background: var(--brand-color);
+    color: var(--brand-color-two);
+    border-radius: 3px;
+    border: none;
+    text-decoration: none;
+    transition: .3s;
+
+    &:hover{
+        box-shadow: 2px 2px 2px var(--brand-color-two);
+    }
+}
+
+/* survey main */
+#sign-up-main{
+    width: 100%;
+    height: 100vh;
+}
+#survey-text{
+    margin: 2rem 0 3rem 0;
+}
+#survey-text h3{
+    color: var(--primary-color) !important;
+    font-size: 50px;
+}
+#survey-text h5{
+    color: var(--primary-color) !important;
+    font-size: 25px;
+}
+
+
+#survey-text img{
+    /* width: 150px !important;
+    height: 70px; */
+    margin: 1rem;
+    cursor: pointer;
+    transition: .3s;
+
+    &:hover{
+        transform: translateY(-2px);
+    }
+}
+
+/* form */
+form{
+    padding: 1rem;
+    width: 467px;
+    background: var(--primary-color);
+    border-radius: 5px;
+}
+form h2{
+    color: var(--brand-color);
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 2rem;
+}
+#face-book{
+    padding: 0.5rem 5rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    background: blue;
+    border-radius: 3px;
+    margin-left: 3.5rem;
+    transition: .3s;
+
+    &:hover{
+        background: #0101bf;
+    }
+}
+.hr-box{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 1rem;
+}
+.hr-box p{
+    font-weight: bold;
+    margin: 0 0.5rem;
+}
+.hr-box hr{
+    width: 200px;
+}
+
+
+
+#face-book i{
+    margin-right: 0.5rem;
+}
+.name{
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.email{
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+.email input{
+    width: 100%;
+    padding-left: 30px !important;
+}
+.input-container p{
+    position: absolute;
+    color: red;
+    font-size: 12px;
+    right: 0.5rem;
+    top: 0.7rem;
+    /* display: none; */
+}
+.submit{
+    position: relative;
+}
+
+.password{
+    position: relative;
+    display: block;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+.password input{
+    width: 100%;
+    padding-left: 30px !important;
+}
+
+.icon{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: grey;
+}
+input{
+    padding-left: 25px;
+    border: none;
+    border-radius: 3px;
+    height: 40px;
+    /* border-bottom: solid 1px var(--secondary-color); */
+}
+input:focus{
+    outline: none;
+    /* border-color: var(--brand-color-two); */
+}
+form a{
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#make-money{
+    display: block;
+    margin: auto;
+    border-radius: 3px;
+    color: var(--primary-color);
+    background: var(--brand-color);
+    padding: 0.5rem 2rem;
+    border: none;
+    width: 200px;
+    text-align: center;
+    transition: .3s;
+    color: var(--primary-color);
+
+    &:hover{
+        box-shadow: 2px 2px 2px var(--brand-color-two);
+        color: var(--brand-color-two);
+    }
+}
+
+form #condition{
+    text-align: center;
+    color: var(--color-dark);
+    font-size: 12px;
+    margin-top: 2rem;
+}
+#condition span{
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.input-container p i{
+    color: seagreen;
+}
+
+
+
+/* Survey Main */
+#survey-main{
+    width: 100%;
+    height: 100vh;
+    z-index: 100;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    position: absolute;
+    top: 0;
+    left: -100rem;
+    transition: .3s;
+    overflow-y: hidden !important;
+}
+#survey-main.show{
+    left: 0;
+}
+
+#instruction-box{
+    background: var(--primary-color);
+    width: 500px;
+    padding: 2rem;
+    position: absolute;
+    /* top: 50%; */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: none;
+    border-radius: 5px;
+    transition: .3s;
+    box-shadow: 0 0 10px var(--brand-color-two);
+    top: -50%;
+}
+#instruction-box.show{
+    top: 50%;
+}
+#instruction-box h5{
+    font-size: 25px;
+    font-family: var(--header-font);
+    color: var(--brand-color);
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+#instruction-box ul{
+    list-style:decimal
+}
+#instruction-box ul li{
+    font-size: 18px;
+    color: var(--brand-color);
+    margin-bottom: 0.5rem;
+}
+.age-input{
+    position: relative;
+    width: 100%;
+    padding: 0 1rem;
+}
+.age-input input{
+    width: 100%;
+    display: block;
+    margin: auto;
+    border: none;
+    border-radius: 3px;
+    margin-bottom: 2rem;
+}
+.age-input p{
+    color: red;
+    position: absolute;
+    top: 2.2rem;
+    right: 2.8rem;
+    font-size: 12px;
+}
+.age-input p i{
+    color: seagreen;
+}
+#survey-btn-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#survey-btn-box #start-survey{
+    padding: 0.5rem 1rem;
+    color: var(--brand-color-two);
+    text-decoration: none;
+    border: none;
+    border-radius: 3px;
+    margin: 0 0.5rem;
+    background: var(--brand-color);
+    transition: .3s;
+
+    &:hover{
+        box-shadow: 2px 2px 2px var(--brand-color-two);
+    }
+}
+
+#survey-btn-box #home-btn{
+    padding: 0.5rem 1rem;
+    color: var(--brand-color);
+    text-decoration: none;
+    border: none;
+    border-radius: 3px;
+    margin: 0 0.5rem;
+    background: var(--brand-color-two);
+    transition: .3s;
+
+    &:hover{
+        box-shadow: 0 0 10px var(--brand-color);
+    }
+}
+
+#congrats-box{
+    background: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 10px var(--brand-color-two);
+    width: 500px;
+    padding: 2rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* left: -50rem; */
+}
+#congrats-box.hide{
+    left: -50%;
+}
+#large-icon{
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: 150px;
+}
+
+#large-icon p{
+    text-align: center;
+}
+#large-icon i{
+    font-size: 100px;
+    color: seagreen;
+}
+#congrats-box h1{
+    font-size: 40px;
+    color: seagreen;
+    text-align: center;
+}
+#congrats-box p{
+    text-align: center;
+}
+#congrats-box a{
+    padding: 0.5rem 1rem;
+    width: 150px;
+    display: block;
+    margin: auto;
+    color: var(--primary-color);
+    background: seagreen;
+    border-radius: 5px;
+    transition: .1s;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+
+    &:hover{
+        box-shadow: 0 0 10px var(--brand-color);
+    }
+}

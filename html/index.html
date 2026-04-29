@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animation.css">
+    <link rel="stylesheet" href="../css/media_query.css">
+    <link rel="stylesheet" href="../bootstrap-5.3.7-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal_Portfolio</title>
+</head>
+<body>
+    <!-- Falling Objects -->
+     <div class="falling-container">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+     </div>
+
+
+        <!-- HEADER -->
+    <!-- header/navbar -->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><<MAC-NEO/>MAC-NEO/></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="bi bi-house nav-icon"></i> Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about"><i class="bi bi-person nav-icon"></i> About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skill"><i class="bi bi-code-slash nav-icon"></i> Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#project"><i class="bi bi-rocket-takeoff nav-icon"></i> Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact"><i class="bi bi-person nav-icon"></i> Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div id="time-theme" class="d-flex">
+                    <div id="clock">00 : 00 : 00 AM</div>
+                    <div id="theme"><i class="bi bi-gear" id="gear"></i></div>
+                </div>
+            </div>
+        </nav>
+        <!-- <hr> -->
+    </header>
+    <!-- header/navbar end -->
+
+
+
+        <!-- ASIDE -->
+    <aside>
+        <section id="survey" class="animate__animated animate__pulse animate__delay-5s 	5s animate__infinite 	infinite animate__slow 	2s">
+            <h5>Want a quick cash?</h5>
+            <p>Did you know you can earn money by just answering few simple questions?</p>
+            <a href="../html/signup.html" id="start-earning-btn">Start Earning</a>
+        </section>
+    </aside>
+        <!-- ASIDE -->
+
+        <!-- MAIN -->
+    <main>
+        <!-- hero section -->
+        <section id="hero" class="section-margin">
+            <div class="container-fluid">
+                <div class="row" id="hero-row">
+                    <div class="col-lg-7 initial-col">
+                        <h5 class="todo">Hello I'm <span class="cursor">|</span></h5>
+                        <h1 class="todo">Const = <br>Mac-Neo ;</h1>
+                        <h6 class="todo">// Full Stact Developer & Graphic Designer</h6>
+                        <p class="todo">Passionate developer creating exceptional digital experiences with modern technologies.</p>
+                        <div class="todo" id="hero-btn-box">
+                            <button id="in-touch" class="hero-btn">Get In Touch <i class="bi bi-arrow-right"></i></button>
+                            <button id="view-project" class="hero-btn">View Projects <i class="bi bi-code-slash"></i></button>
+                        </div>
+                        <div class="todo" id="hero-icon-box">
+                            <i class="bi bi-github"></i>
+                            <i class="bi bi-linkedin"></i>
+                            <i class="bi bi-twitter-x"></i>
+                            <i class="bi bi-whatsapp"></i>
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 pt-5 relative-col">
+                        <div class="todo-fade" id="large-icon-container"><i id="large-code-icon" class="bi bi-code-slash todo-fade"></i></div>
+                        
+                        <div class="todo-fade" id="Language-container">
+                            <button id="javascript" class="script"><i class="bi bi-javascript"></i> JavaScript</button>
+                            <button id="react" class="script"><img src="../img/react.png" alt=""> React.Js</button>
+                            <button id="php" class="script"><i class="bi bi-filetype-php"></i> PHP/Laravel</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- hero section end -->
+
+
+        <!-- about section -->
+        <section id="about" class="section-margin">
+            <div class="container-fluid">
+                <div class="d-flex about-box">
+                    <h5>01</h5>
+                    <hr>
+                    <h1>< About Me/></h1>
+                    <hr>
+                </div>
+                <div class="row">
+                    <div class="col-lg-7">
+                        <p class="todo">I'm a passionate Full Stack Developer with over 5 years of experience in building <br>modern web applications and mobile solutions. I specialize in JavaScript <br>technologies, React, Node.js, and creating beautiful user interfaces.</p>
+                        <div id="about-card-container" class="todo">
+                            <div class="about-card">
+                                <h2 class="counter" data-target="20"></h2>
+                                <p>Projects</p>
+                            </div>
+                            <div class="about-card">
+                                <h2 class="counter-two" data-target="2">2</h2>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="about-card">
+                                <h2 class="counter-three" data-target="10">10</h2>
+                                <p>Happy Clients</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 todo">
+                       <a href="../img/my-pic.png"> <img src="../img/my-pic.png" alt="" id="about-img" class="img-fluid"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- about section end-->
+
+
+        <!-- skill section -->
+        <section id="skill" class="section-margin">
+            <div class="container-fluid">
+                <div class="d-flex about-box">
+                    <h5>02</h5>
+                    <hr>
+                    <h1 class="text-center">< Skills /></h1>
+                    <hr>
+                </div>
+                <p class="text-center todo" id="skill-p">I love to think outside the box and bring unique ideas to life through design, <br>I have proficiency in HTML, CSS, and JavaScript, that ensure that my designs are not only <br>beautiful but also functional. I prioritize the needs and preferences of users, <br>conducting research to understand their behaviors and preferences.</p>
+                <div id="skill-main-box">
+                    <div class="skill-percentage-box">
+                        <h3>Front End</h3>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">HTML</label>
+                                <p>85%</p>
+                            </div>
+                            <progress id="file-progress" value="85" max="100">85%</progress>
+                        </div>
+
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">CSS</label>
+                                <p>75%</p>
+                            </div>
+                            <progress id="file-progress" value="75" max="100">75%</progress>
+                        </div>
+
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">JavaScript</label>
+                                <p>65%</p>
+                            </div>
+                            <progress id="file-progress" value="65" max="100">65%</progress>
+                        </div>
+
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">BootStrap</label>
+                                <p>70%</p>
+                            </div>
+                            <progress id="file-progress" value="70" max="100">70%</progress>
+                        </div>
+                    </div>
+
+                    <div class="skill-percentage-box">
+                        <h3>Back End</h3>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">PHP</label>
+                                <p>65%</p>
+                            </div>
+                            <progress id="file-progress" value="65" max="100">65%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">SQL</label>
+                                <p>70%</p>
+                            </div>
+                            <progress id="file-progress" value="70" max="100">70%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">Laravel</label>
+                                <p>70%</p>
+                            </div>
+                            <progress id="file-progress" value="70" max="100">70%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">Node.js</label>
+                                <p>60%</p>
+                            </div>
+                            <progress id="file-progress" value="60" max="100">60%</progress>
+                        </div>
+                    </div>
+
+                    <div class="skill-percentage-box">
+                        <h3>Other Skills</h3>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">MS Word</label>
+                                <p>90%</p>
+                            </div>
+                            <progress id="file-progress" value="90" max="100">90%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">MS Excel</label>
+                                <p>75%</p>
+                            </div>
+                            <progress id="file-progress" value="75" max="100">75%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">Corel Draw</label>
+                                <p>65%</p>
+                            </div>
+                            <progress id="file-progress" value="65" max="100">65%</progress>
+                        </div>
+                        <div class="percentage-card todo">
+                            <div class="skill-name">
+                                <label for="file-progress">Power Point</label>
+                                <p>70%</p>
+                            </div>
+                            <progress id="file-progress" value="70" max="100">70%</progress>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- skill section end-->
+
+
+
+
+        <!-- project section -->
+        <section id="project" class="section-margin">
+            <div class="container-fluid">
+                <div class="d-flex about-box">
+                    <h5>03</h5>
+                    <hr>
+                    <h1 class="text-center">< Projects /></h1>
+                    <hr>
+                </div>
+                <div id="project-main-box">
+                    <div class="project-card">
+                        <div class="project-card-img todo"><img src="../img/1-FirstBank-image.jpg" alt="" class="img-fluid"></div>
+                        <h4 class="todo">First Bank Replica</h4>
+                        <p class="todo">First Bank website landing page with functionality and interractivity and responsive</p>
+                        <div class="project-btn-box todo">
+                            <a href="#">HTML</a>
+                            <a href="#">CSS</a>
+                            <a href="#">JavaSCript</a>
+                            <a href="#">Bootstrap</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-card-img todo"><img src="../img/jumia.jpg" alt="" class="img-fluid"></div>
+                        <h4 class="todo">Jumia Replica</h4>
+                        <p class="todo">Jumia website landing page with functionality and interractivity and responsive</p>
+                        <div class="project-btn-box todo">
+                            <a href="#">HTML</a>
+                            <a href="#">CSS</a>
+                            <a href="#">JavaSCript</a>
+                            <a href="#">Bootstrap</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-card-img todo"><img src="../img/union-bank.webp" alt="" class="img-fluid"></div>
+                        <h4 class="todo">Union Bank Replica</h4>
+                        <p class="todo">A responsive Union Bank website landing page with functionality and interractivities and cool features</p>
+                        <div class="project-btn-box todo">
+                            <a href="#">HTML</a>
+                            <a href="#">CSS</a>
+                            <a href="#">JavaSCript</a>
+                            <a href="#">Bootstrap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- skill section end-->
+
+
+
+        <!-- contact section -->
+        <section id="contact" class="section-margin">
+            <div class="container-fluid">
+                <div class="d-flex about-box">
+                    <h5>04</h5>
+                    <hr>
+                    <h1>< Contact /></h1>
+                    <hr>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="info-box todo">
+                            <div class="info">
+                                <i class="bi bi-envelope-fill"></i>
+                                <div class="details">
+                                    <h5>Email</h5>
+                                    <a href="#">macneo443@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box todo">
+                            <div class="info">
+                                <i class="bi bi-telephone-fill"></i>
+                                <div class="details">
+                                    <h5>Phone</h5>
+                                    <a href="#">+2349159225277</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box todo">
+                            <div class="info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <div class="details">
+                                    <h5>Location</h5>
+                                    <a href="#">Benin City, Edo State Nigeria.</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8 px-5">
+                        <form action="post">
+                            <input class="todo" type="text" placeholder="Name">
+                            <input class="todo" type="email" placeholder="Email">
+                            <input class="todo" type="text" placeholder="Subject">
+                            <textarea class="todo" name="" id="" placeholder="Message"></textarea>
+                            <a class="todo" href="#" id="send">Send Message <i class="bi bi-send"></i></a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- contact section end-->
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <div id="copy-right">
+                <p><b>© 2025 Developer Portfolio</b>  •  Built with passion and code</p>
+                <p id="by-me">by <button id="me-btn"><</>/> Mac-Neo</button></p>
+            </div>
+            <div id="footer-icon-box">
+                <i class="bi bi-github"></i>
+                <i class="bi bi-linkedin"></i>
+                <i class="bi bi-twitter"></i>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="../JavaScript/themeClock.js"></script>
+    <script src="../JavaScript/projectCounter.js"></script>
+    <script src="../JavaScript/yearsCounter.js"></script>
+    <script src="../JavaScript/clientCounter.js"></script>
+    <script src="../JavaScript/skill.js"></script>
+    <script src="../JavaScript/animate.js"></script>
+    <script src="../bootstrap-5.3.7-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>
